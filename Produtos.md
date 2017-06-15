@@ -18,7 +18,7 @@ Cria um novo produto.
   "workload": "30hrs",
   "cover_image": 9,
   "certificate": 1,
-  "medias": [22,26,32] //Ids das medias deste produto
+  "medias": [22,26,32] #Ids das medias deste produto
 }
 ```
 
