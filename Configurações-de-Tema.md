@@ -6,7 +6,7 @@
 
 A primeria coisa que deve ser feita é criar os dois temas padrão, um customizável e outro não. Para isso basta fazer um post no endpoint acima, passando na requisição as configurações padrão dos respectivos temas, como propõe a estrutura abaixo.
 
-```json
+```javascript
 {
 	"not_customizable": {
 		"typography": "{\"testando API2\": \"testando api2...\"}",
@@ -39,7 +39,7 @@ Mostra as configurações de um tema específico.
 
 `PUT ../api/admin/themes/{theme_id}`
 
-```
+```javascript
 {
 	"typography": "{\"testando API UPDATED\": \"testando api UPDATED...\"}",
 	"font_colors": "{\"testando API UPDATED\": \"testando api UPDATED...\"}",
