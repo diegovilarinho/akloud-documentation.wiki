@@ -5,7 +5,7 @@
 Cria um novo produto.
 
 ### Exemplo de Request para criação de um novo produto.
-```json
+```javascript
 {
   "name": "Curso de Férias",
   "description": "<p>Crieee uma descrição rica para o seu produto</p>",
@@ -18,7 +18,7 @@ Cria um novo produto.
   "workload": "30hrs",
   "cover_image": 9,
   "certificate": 1,
-  "medias": [22,26,32] #Ids das medias deste produto
+  "medias": [22,26,32] // Ids das medias deste produto
 }
 ```
 
