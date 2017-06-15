@@ -3,6 +3,7 @@
 ## Listando os Tipos de Questionários e Tipos de Questões
 
 `GET ../api/admin/basics/types/questionnaire`
+
 `GET ../api/admin/basics/types/question`
 
 ### Tipos de Questionários
