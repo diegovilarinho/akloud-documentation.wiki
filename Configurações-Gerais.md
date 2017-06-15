@@ -6,7 +6,7 @@
 Atualiza as configurações gerais do A-kloud. Hoje essas configurações são constituídas apenas do e-mail de envio dos formulários do portal.
 
 ### Exemplo de requisição de atualização das configurações gerais do A-kloud
-```json
+```javascript
 {
 	"form_sender_email": "contato@diegovilarinho.com.br"
 }
