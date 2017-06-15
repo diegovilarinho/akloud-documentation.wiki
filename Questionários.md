@@ -10,7 +10,7 @@
 
 ```javascript
 {
-  "quesionnaire_types" => [
+  "quesionnaire_types": [
     {
       "id": 1,
       "name": "exam",
@@ -35,7 +35,7 @@
 
 ```javascript
 {
-  "question_types" => [
+  "question_types": [
     {
       "id": 1,
       "name": "assertive",
